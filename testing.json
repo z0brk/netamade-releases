@@ -1,0 +1,12 @@
+{
+  "versionName": "5.3.6-TEST-1218_2203",
+  "versionCode": 249,
+  "channel": "testing",
+  "testing": true,
+  "buildTime": "2026-12-18 22:03:16",
+  "releaseVersion": "v5.3.6-TEST-1218_2203-testing",
+  "releaseFilename": "netamade-testing-5.3.6-TEST-1218_2203-249.apk",
+  "apkMd5": "db4c0a929fa5560357c9575162bca039",
+  "sourceCommit": "49eef5cbce11830d6ca1d60f24d5350d43df6058",
+  "sourceBranch": "v5.3.x"
+}

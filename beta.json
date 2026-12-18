@@ -1,0 +1,12 @@
+{
+  "versionName": "5.3.6-BETA-1218_2158",
+  "versionCode": 249,
+  "channel": "beta",
+  "testing": true,
+  "buildTime": "2026-12-18 21:58:05",
+  "releaseVersion": "v5.3.6-BETA-1218_2158-beta",
+  "releaseFilename": "netamade-beta-5.3.6-BETA-1218_2158-249.apk",
+  "apkMd5": "57b99c4247d7614e7e33d114d7893ad5",
+  "sourceCommit": "49eef5cbce11830d6ca1d60f24d5350d43df6058",
+  "sourceBranch": "v5.3.x"
+}
