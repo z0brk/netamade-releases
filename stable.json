@@ -1,0 +1,12 @@
+{
+  "versionName": "5.3.8-REL",
+  "versionCode": 252,
+  "channel": "stable",
+  "testing": false,
+  "buildTime": "2026-12-26 21:09:27",
+  "releaseVersion": "v5.3.8-REL-stable",
+  "releaseFilename": "netamade-stable-5.3.8-REL-252.apk",
+  "apkMd5": "7c87c20429769f432e65245144dd5e61",
+  "sourceCommit": "cff5c7d087f35b82cc66380ed5ffe7ac573fd897",
+  "sourceBranch": "v5.3.x"
+}

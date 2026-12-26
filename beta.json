@@ -1,0 +1,12 @@
+{
+  "versionName": "5.3.9-BETA-1227_0026",
+  "versionCode": 252,
+  "channel": "beta",
+  "testing": true,
+  "buildTime": "2026-12-27 00:26:56",
+  "releaseVersion": "v5.3.9-BETA-1227_0026-beta",
+  "releaseFilename": "netamade-beta-5.3.9-BETA-1227_0026-252.apk",
+  "apkMd5": "8d07d5cf81fd32f416844d1f1f238cdd",
+  "sourceCommit": "fe11ae1764aef9004ea3c11a04e1d225fa1abaf3",
+  "sourceBranch": "v5.3.x"
+}
