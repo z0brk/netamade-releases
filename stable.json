@@ -1,0 +1,12 @@
+{
+  "versionName": "6.0.2-REL",
+  "versionCode": 255,
+  "channel": "stable",
+  "testing": false,
+  "buildTime": "2027-01-02 21:56:55",
+  "releaseVersion": "v6.0.2-REL-stable",
+  "releaseFilename": "netamade-stable-6.0.2-REL-255.apk",
+  "apkMd5": "6c97932814cecb08203f198e532e838b",
+  "sourceCommit": "15456fff0cd765d243296be57ba94ab423d3af61",
+  "sourceBranch": "v6.0.x"
+}

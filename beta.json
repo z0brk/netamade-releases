@@ -1,0 +1,12 @@
+{
+  "versionName": "6.0.3-BETA-0102_2311",
+  "versionCode": 255,
+  "channel": "beta",
+  "testing": true,
+  "buildTime": "2027-01-02 23:11:10",
+  "releaseVersion": "v6.0.3-BETA-0102_2311-beta",
+  "releaseFilename": "netamade-beta-6.0.3-BETA-0102_2311-255.apk",
+  "apkMd5": "faaec0f02e195678e0a91d9ccf77f6e9",
+  "sourceCommit": "1311f02fa0d580a2854346263656edb397b44cfa",
+  "sourceBranch": "v6.0.x"
+}

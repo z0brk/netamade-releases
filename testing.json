@@ -1,0 +1,12 @@
+{
+  "versionName": "6.0.3-TEST-0102_2304",
+  "versionCode": 255,
+  "channel": "testing",
+  "testing": true,
+  "buildTime": "2027-01-02 23:04:37",
+  "releaseVersion": "v6.0.3-TEST-0102_2304-testing",
+  "releaseFilename": "netamade-testing-6.0.3-TEST-0102_2304-255.apk",
+  "apkMd5": "5258f828ef7fc84b25de3a9ad60aaac8",
+  "sourceCommit": "1311f02fa0d580a2854346263656edb397b44cfa",
+  "sourceBranch": "v6.0.x"
+}
